@@ -15,6 +15,10 @@ app.get('/signup',(req,res)=>{
     res.send('This is signup page')
 })
 
+app.get('/logout',(req,res)=>{
+    res.send('This is logout page')
+})
+
 app.listen(process.env.PORT, () => {
   console.log(`Example app listening on port ${port}`)
 })
